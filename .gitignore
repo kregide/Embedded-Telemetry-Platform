@@ -1,4 +1,26 @@
+# --- STM32CubeIDE / Build Folders ---
 Debug/
 Release/
+build/
+
+# --- IDE Specific Metadata ---
 .settings/
+.vscode/
+.idea/
+*.launch
+.project
+.cproject
+
+# --- Build Outputs ---
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.su
+*.d
+*.list
+
+# --- OS Specific Files ---
 .DS_Store
+Thumbs.db
